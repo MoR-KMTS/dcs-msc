@@ -1,0 +1,15 @@
+<Project>
+    <PropertyGroup>
+        <!-- Shared by every project in the repo -->
+        <TargetFramework>net10.0</TargetFramework>
+        <LangVersion>13.0</LangVersion>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+
+        <!-- Moderate strictness for a take-home; README notes we'd enable AnalysisMode=All -->
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+        <!-- Versions live in Directory.Packages.props -->
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    </PropertyGroup>
+</Project>
